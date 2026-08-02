@@ -1,4 +1,5 @@
 import Logo from "./Logo";
+import { motion } from "motion/react";
 
 export default function Footer({ id }: { id?: string }) {
   return (
@@ -13,8 +14,22 @@ export default function Footer({ id }: { id?: string }) {
         <div className="text-center mb-12">
             <h4 className="text-xl font-bold text-white mb-4">Deixe sua avaliação para irmos mais longe</h4>
             <div className="flex justify-center gap-4">
-                <a href="https://www.google.com/maps/dir/-9.7545559,-35.8160375/Iron+Physique,+Galeria+Bethel+-+Av.+Caravelas+-+Praia+do+Franc%C3%AAs,+Mal.+Deodoro+-+AL,+57160-000/@-9.7565861,-35.8647893,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x70151f5959084e7:0xf2a15bd88d250b0f!2m2!1d-35.850546!2d-9.7670208?hl=pt-BR&authuser=3&entry=ttu&g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D" className="bg-gold-noble text-black-deep px-6 py-3 rounded-none font-bold hover:opacity-90 uppercase tracking-widest text-sm">COMO CHEGAR</a>
-                <a href="https://www.google.com/maps/place/Iron+Physique/@-9.7670208,-35.850546,17z/data=!3m1!4b1!4m6!3m5!1s0x70151f5959084e7:0xf2a15bd88d250b0f!8m2!3d-9.7670208!4d-35.850546!16s%2Fg%2F11sb9q_q1k?entry=ttu" className="border border-white text-white px-6 py-3 rounded-none font-bold hover:bg-white hover:text-black-deep uppercase tracking-widest text-sm">VER PERFIL</a>
+                <a href="https://www.google.com/maps/dir/-9.7545559,-35.8160375/Iron+Physique,+Galeria+Bethel+-+Av.+Caravelas+-+Praia+do+Franc%C3%AAs,+Mal.+Deodoro+-+AL,+57160-000/@-9.7565861,-35.8647893,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x70151f5959084e7:0xf2a15bd88d250b0f!2m2!1d-35.850546!2d-9.7670208?hl=pt-BR&authuser=3&entry=ttu&g_ep=EgoyMDI2MDcyOS4wIKXMDSoASAFQAw%3D%3D" className="relative overflow-hidden inline-block border border-gold-noble bg-gold-noble text-rich-black px-6 py-3 rounded-full font-bold hover:bg-gold-hover transition-colors uppercase tracking-widest text-sm">
+                  <motion.div
+                    className="absolute inset-0 bg-gradient-to-r from-transparent via-white/40 to-transparent"
+                    animate={{ x: ["-100%", "100%"] }}
+                    transition={{ repeat: Infinity, duration: 2, ease: "linear" }}
+                  />
+                  COMO CHEGAR
+                </a>
+                <a href="https://www.google.com/maps/place/Iron+Physique/@-9.7670208,-35.850546,17z/data=!3m1!4b1!4m6!3m5!1s0x70151f5959084e7:0xf2a15bd88d250b0f!8m2!3d-9.7670208!4d-35.850546!16s%2Fg%2F11sb9q_q1k?entry=ttu" className="relative overflow-hidden inline-block border border-white text-white px-6 py-3 rounded-full font-bold hover:bg-white hover:text-black-deep transition-all uppercase tracking-widest text-sm">
+                  <motion.div
+                    className="absolute inset-0 bg-gradient-to-r from-transparent via-white/40 to-transparent"
+                    animate={{ x: ["-100%", "100%"] }}
+                    transition={{ repeat: Infinity, duration: 2, ease: "linear" }}
+                  />
+                  VER PERFIL
+                </a>
             </div>
         </div>
 

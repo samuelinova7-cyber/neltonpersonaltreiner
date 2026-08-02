@@ -28,9 +28,14 @@ export default function FAQ() {
           {faqData.map((item, index) => (
             <div key={index} className="border border-border-dark rounded-sm overflow-hidden">
               <button
-                className="w-full text-left p-6 text-white font-bold uppercase hover:bg-graphite transition-colors flex justify-between items-center"
+                className="w-full relative overflow-hidden text-left p-6 text-white font-bold uppercase hover:bg-graphite transition-colors flex justify-between items-center rounded-sm border border-gold-noble/20"
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
               >
+                <motion.div
+                  className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent"
+                  animate={{ x: ["-100%", "100%"] }}
+                  transition={{ repeat: Infinity, duration: 2, ease: "linear" }}
+                />
                 {item.q}
                 <span className="text-gold-noble">{openIndex === index ? '−' : '+'}</span>
               </button>

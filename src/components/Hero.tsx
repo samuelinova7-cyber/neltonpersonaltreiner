@@ -30,9 +30,14 @@ export default function Hero() {
           
           <div className="pt-4">
             <a 
-              href="#"
-              className="inline-block bg-gold-noble text-black-deep font-bold py-4 px-8 rounded-none text-lg hover:opacity-90 transition-opacity uppercase tracking-widest"
+              href="#footer"
+              className="relative overflow-hidden inline-block border border-gold-noble bg-gold-noble text-rich-black font-bold py-4 px-8 rounded-full text-lg hover:bg-gold-hover transition-colors uppercase tracking-widest"
             >
+              <motion.div
+                className="absolute inset-0 bg-gradient-to-r from-transparent via-white/40 to-transparent"
+                animate={{ x: ["-100%", "100%"] }}
+                transition={{ repeat: Infinity, duration: 2, ease: "linear" }}
+              />
               QUERO COMEÇAR MINHA TRANSFORMAÇÃO
             </a>
           </div>
