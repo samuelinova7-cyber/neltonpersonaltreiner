@@ -1,0 +1,6 @@
+{
+  "name": "Nelton Basílio Personal Trainer",
+  "description": "Landing page for personal trainer Nelton Basílio focusing on high-performance training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rich-black: #0A0A0A;
+  --color-graphite: #121212;
+  --color-gold-noble: #C59B27;
+  --color-gold-hover: #E5BD56;
+  --color-bronze-dark: #8C6B19;
+  --color-border-dark: #242424;
+}
+
+body {
+  @apply bg-rich-black text-white font-sans;
+}
