@@ -1,9 +1,12 @@
+import Logo from "./Logo";
+
 export default function Footer({ id }: { id?: string }) {
   return (
     <footer id={id} className="bg-rich-black py-16 px-6 border-t border-gold-noble/20">
-      <div className="container mx-auto">
+      <div className="container mx-auto flex flex-col items-center">
+        <Logo className="w-20 h-20 mb-8" />
         <div className="flex items-center gap-4 mb-16 justify-center">
-            <span className="text-4xl font-bold text-gold-noble/50">06</span>
+            <span className="text-4xl font-bold text-gold-noble/50">07</span>
             <h3 className="text-3xl font-bold text-white uppercase">Informações e Localização</h3>
         </div>
 
