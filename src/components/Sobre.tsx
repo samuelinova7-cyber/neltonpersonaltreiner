@@ -10,7 +10,7 @@ const planos = {
     { plano: "Mensal", valor: "R$ 200,00", desc: "Avaliação + Protocolo" },
   ],
   personal: [
-    { freq: "2x por semana", valor: "R$ 560,00" },
+    { freq: "2x por semana", valor: "R$ 600,00" },
     { freq: "3x por semana", valor: "R$ 840,00" },
     { freq: "4x por semana", valor: "R$ 1.120,00" },
     { freq: "5x por semana", valor: "R$ 1.400,00" },
