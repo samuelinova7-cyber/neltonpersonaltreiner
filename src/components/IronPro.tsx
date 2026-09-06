@@ -35,11 +35,36 @@ export default function IronPro() {
           <p className="text-gray-300 font-light max-w-2xl mx-auto text-lg mb-12">
             "Mais que roupa. É identidade. Criamos peças que unem tecnologia, conforto e design minimalista para acompanhar sua melhor versão."
           </p>
-          <img
-            src="https://res.cloudinary.com/mcmdjnsb/image/upload/v1785700813/WhatsApp_Image_2026-08-02_at_4.55.32_PM_jptacc.jpg"
-            alt="Iron Pro Collection"
-            className="w-full max-w-4xl mx-auto mb-20 shadow-2xl border border-gold-noble/20"
-          />
+          
+          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto mb-20 items-center">
+            <div className="border border-gold-noble/30 shadow-2xl overflow-hidden bg-rich-black group flex flex-col justify-between">
+              <div className="w-full bg-rich-black flex items-center justify-center p-2">
+                <img
+                  src="https://res.cloudinary.com/ddfacd0wf/image/upload/v1788705820/WhatsApp_Image_2026-09-06_at_11.39.34_AM_u4dn1q.jpg"
+                  alt="Iron Pro Collection"
+                  className="w-full h-auto max-h-[600px] object-contain group-hover:scale-102 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4 bg-rich-black/95 text-left border-t border-gold-noble/20">
+                <span className="text-xs text-gold-noble font-bold uppercase tracking-widest">Coleção Genesis</span>
+                <h4 className="text-white text-lg font-bold">Essential Tee & Linha Performance</h4>
+              </div>
+            </div>
+
+            <div className="border border-gold-noble/30 shadow-2xl overflow-hidden bg-rich-black group flex flex-col justify-between">
+              <div className="w-full bg-rich-black flex items-center justify-center p-2">
+                <img
+                  src="https://res.cloudinary.com/ddfacd0wf/image/upload/v1788705859/WhatsApp_Image_2026-09-06_at_11.37.11_AM_yfd367.jpg"
+                  alt="Iron Pro Motion Shorts"
+                  className="w-full h-auto max-h-[600px] object-contain group-hover:scale-102 transition-transform duration-500"
+                />
+              </div>
+              <div className="p-4 bg-rich-black/95 text-left border-t border-gold-noble/20">
+                <span className="text-xs text-gold-noble font-bold uppercase tracking-widest">Motion Shorts</span>
+                <h4 className="text-white text-lg font-bold">Shorts Performance com Elastano</h4>
+              </div>
+            </div>
+          </div>
         </motion.div>
         
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
