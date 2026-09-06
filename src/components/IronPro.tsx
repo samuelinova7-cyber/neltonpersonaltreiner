@@ -40,7 +40,7 @@ export default function IronPro() {
             <div className="border border-gold-noble/30 shadow-2xl overflow-hidden bg-rich-black group flex flex-col justify-between">
               <div className="w-full bg-rich-black flex items-center justify-center p-2">
                 <img
-                  src="https://res.cloudinary.com/ddfacd0wf/image/upload/v1788705820/WhatsApp_Image_2026-09-06_at_11.39.34_AM_u4dn1q.jpg"
+                  src="https://res.cloudinary.com/dky9oxhzt/image/upload/v1788716834/IMG_5426_l2fqgk.jpg"
                   alt="Iron Pro Collection"
                   className="w-full h-auto max-h-[600px] object-contain group-hover:scale-102 transition-transform duration-500"
                 />
